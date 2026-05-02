@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анализ рисков публичных Wi-Fi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+}
+
+header {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #60a5fa;
+}
+
+.card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #1f2937;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.risk { color: #f87171; }
+.safe { color: #34d399; }
+
+.badge {
+    background: #22c55e;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #9ca3af;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Анализ рисков публичных Wi-Fi сетей</h1>
+<p>и методы защиты персональных данных пользователей</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2 class="section-title">📌 Актуальность</h2>
+<p>
+В современном мире люди ежедневно используют публичные Wi-Fi сети: в кафе, школах,
+торговых центрах и транспорте. Однако большинство пользователей не задумываются о том,
+что такие сети могут представлять серьёзную угрозу для их личных данных.
+</p>
+</div>
+
+<div class="card">
+<h2 class="section-title">🎯 Цель и задачи</h2>
+<p><b>Цель:</b> изучить риски публичных Wi-Fi сетей и способы защиты.</p>
+<ul>
+<li>Определить основные угрозы</li>
+<li>Изучить методы атак</li>
+<li>Рассмотреть способы защиты</li>
+<li>Создать практический продукт</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 class="section-title">⚠️ Основные угрозы</h2>
+<div class="grid">
+
+<div class="card">
+<h3 class="risk">Перехват данных</h3>
+<p>Злоумышленник может видеть логины, пароли и переписку.</p>
+</div>
+
+<div class="card">
+<h3 class="risk">Фейковые сети</h3>
+<p>Создаётся сеть с похожим названием, чтобы обмануть пользователя.</p>
+</div>
+
+<div class="card">
+<h3 class="risk">Вредоносное ПО</h3>
+<p>Устройство может быть заражено через небезопасное соединение.</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2 class="section-title">🔍 Методы атак</h2>
+<ul>
+<li><b>Man-in-the-Middle</b> — перехват данных между пользователем и сервером</li>
+<li><b>Sniffing</b> — анализ сетевого трафика</li>
+<li><b>Evil Twin</b> — поддельная Wi-Fi сеть</li>
+<li><b>Session Hijacking</b> — перехват сессии пользователя</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 class="section-title">✅ Методы защиты</h2>
+<div class="grid">
+
+<div class="card">
+<h3 class="safe">VPN</h3>
+<p>Шифрует соединение и скрывает данные.</p>
+</div>
+
+<div class="card">
+<h3 class="safe">Проверка сети</h3>
+<p>Всегда уточняй название Wi-Fi.</p>
+</div>
+
+<div class="card">
+<h3 class="safe">Безопасное поведение</h3>
+<p>Не вводи важные данные в публичной сети.</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2 class="section-title">🔐 Бесплатные VPN</h2>
+<ul>
+<li>ProtonVPN</li>
+<li>Windscribe</li>
+<li>TunnelBear</li>
+</ul>
+</div>
+
+<div class="card">
+<h2 class="section-title">💡 Практический продукт</h2>
+<p>
+В рамках проекта был разработан «Wi-Fi Паспорт» — карточка формата A6,
+которая содержит основные правила безопасного использования интернета.
+</p>
+
+<ul>
+<li>Чек-лист безопасности</li>
+<li>Список VPN</li>
+<li>QR-код на сайт</li>
+</ul>
+
+<div class="badge">
+Я — цифровой патриот. Мои данные под защитой
+</div>
+</div>
+
+<div class="card">
+<h2 class="section-title">📊 Вывод</h2>
+<p>
+Публичные Wi-Fi сети представляют серьёзную угрозу для пользователей.
+Однако соблюдение простых правил безопасности позволяет значительно снизить риск утечки данных.
+</p>
+</div>
+
+</div>
+
+
+</body>
+</html>
